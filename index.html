@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Haven - Your Perfect Getaway</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Firebase SDK -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/9.22.0/firebase-app-compat.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/9.22.0/firebase-firestore-compat.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container-fluid px-3 px-lg-5">
+            <a class="navbar-brand fw-bold" href="#home">Cozy Haven</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#property">Property</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#video">Video</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#location">Location</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="animated-bg">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+            <div class="floating-shape shape-5"></div>
+            <div class="floating-shape shape-6"></div>
+        </div>
+        <div class="particles-container">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="container text-center text-white">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-8">
+                    <h1 class="display-3 display-md-2 display-lg-1 fw-light mb-4 fade-in glow-text">Your Perfect Getaway Awaits</h1>
+                    <p class="lead mb-5 fade-in-delay">Experience comfort and luxury in the heart of the city</p>
+                    <a href="#contact" class="btn btn-light btn-lg px-5 rounded-pill fade-in-delay-2 pulse-button">
+                        <span class="button-content">Book Your Stay</span>
+                        <span class="button-shine"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Section -->
+    <section id="property" class="py-5 py-md-6 property-section">
+        <div class="section-bg-shapes">
+            <div class="bg-shape shape-circle-1"></div>
+            <div class="bg-shape shape-circle-2"></div>
+            <div class="bg-shape shape-square-1"></div>
+        </div>
+        <div class="container py-4 position-relative" style="z-index: 2;">
+            <h2 class="text-center mb-5 animate-on-scroll">The Property</h2>
+            
+            <div class="row g-4 mb-5">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card property-card h-100 border-0 shadow animate-on-scroll">
+                        <div class="property-image d-flex align-items-center justify-content-center">
+                            <span class="display-1">🏠</span>
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="h5 mb-3">Spacious Living</h3>
+                            <p class="card-text">2 bedrooms, 2 bathrooms with modern furnishings and plenty of natural light throughout.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card property-card h-100 border-0 shadow animate-on-scroll" style="animation-delay: 0.1s;">
+                        <div class="property-image d-flex align-items-center justify-content-center">
+                            <span class="display-1">🍳</span>
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="h5 mb-3">Fully Equipped Kitchen</h3>
+                            <p class="card-text">Cook like a chef with all modern appliances, cookware, and dining essentials.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card property-card h-100 border-0 shadow animate-on-scroll" style="animation-delay: 0.2s;">
+                        <div class="property-image d-flex align-items-center justify-content-center">
+                            <span class="display-1">🌆</span>
+                        </div>
+                        <div class="card-body p-4">
+                            <h3 class="h5 mb-3">Prime Location</h3>
+                            <p class="card-text">Walking distance to restaurants, shops, and major attractions. Perfect for exploring!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="text-center mb-4 animate-on-scroll">Amenities</h3>
+            <div class="row g-3 g-md-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="amenity-item d-flex align-items-center p-3 p-md-4 h-100 animate-on-scroll">
+                        <span class="amenity-icon me-3">📶</span>
+                        <div>
+                            <strong class="d-block mb-1">Fast WiFi</strong>
+                            <small class="text-muted">High-speed internet throughout</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="amenity-item d-flex align-items-center p-3 p-md-4 h-100 animate-on-scroll" style="animation-delay: 0.1s;">
+                        <span class="amenity-icon me-3">❄️</span>
+                        <div>
+                            <strong class="d-block mb-1">Climate Control</strong>
+                            <small class="text-muted">AC and heating for comfort</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="amenity-item d-flex align-items-center p-3 p-md-4 h-100 animate-on-scroll" style="animation-delay: 0.2s;">
+                        <span class="amenity-icon me-3">🅿️</span>
+                        <div>
+                            <strong class="d-block mb-1">Free Parking</strong>
+                            <small class="text-muted">Dedicated parking space included</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="amenity-item d-flex align-items-center p-3 p-md-4 h-100 animate-on-scroll" style="animation-delay: 0.3s;">
+                        <span class="amenity-icon me-3">🧺</span>
+                        <div>
+                            <strong class="d-block mb-1">Washer & Dryer</strong>
+                            <small class="text-muted">In-unit laundry facilities</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase Section -->
+    <section id="video" class="video-section py-5 py-md-6">
+        <div class="section-bg-shapes">
+            <div class="bg-shape shape-triangle-1"></div>
+            <div class="bg-shape shape-hexagon-1"></div>
+            <div class="bg-shape shape-diamond-1"></div>
+        </div>
+        <div class="container py-4 position-relative" style="z-index: 2;">
+            <h2 class="text-center mb-5 animate-on-scroll">Video Tour</h2>
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="video-container animate-on-scroll">
+                        <div class="video-wrapper">
+                            <!-- Replace 'your-video.mp4' with your actual video file path -->
+                            <video controls>
+                                <source src="Assets/Video tour.mp4" type="video/mp4">
+                                <source src="Assets/Video tour.mp4" type="video/webm">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                    <p class="text-center text-muted mt-4 animate-on-scroll">
+                        🎥 Take a virtual tour of your home away from home
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section py-5 py-md-6">
+        <div class="section-bg-shapes">
+            <div class="bg-shape shape-star-1"></div>
+            <div class="bg-shape shape-star-2"></div>
+            <div class="bg-shape shape-circle-3"></div>
+        </div>
+        <div class="container py-4 position-relative" style="z-index: 2;">
+            <h2 class="text-center mb-5">Photo Gallery</h2>
+            
+            <div id="propertyCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+                <div class="carousel-inner rounded-3">
+                    <div class="carousel-item active" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(0)">
+                        <div class="gallery-placeholder d-flex flex-column align-items-center justify-content-center">
+                            <span class="gallery-icon display-1 mb-3">🏡</span>
+                            <p class="h4 mb-0">Living Room</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(1)">
+                        <div class="gallery-placeholder d-flex flex-column align-items-center justify-content-center">
+                            <span class="gallery-icon display-1 mb-3">🛏️</span>
+                            <p class="h4 mb-0">Master Bedroom</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(2)">
+                        <div class="gallery-placeholder d-flex flex-column align-items-center justify-content-center">
+                            <span class="gallery-icon display-1 mb-3">🍽️</span>
+                            <p class="h4 mb-0">Dining Area</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(3)">
+                        <div class="gallery-placeholder d-flex flex-column align-items-center justify-content-center">
+                            <span class="gallery-icon display-1 mb-3">🛁</span>
+                            <p class="h4 mb-0">Bathroom</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-toggle="modal" data-bs-target="#imageModal" onclick="setModalImage(4)">
+                        <div class="gallery-placeholder d-flex flex-column align-items-center justify-content-center">
+                            <span class="gallery-icon display-1 mb-3">🌳</span>
+                            <p class="h4 mb-0">Outdoor Space</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for full-screen images -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content bg-dark">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-flex align-items-center justify-content-center p-0">
+                    <div id="modalImageContent" class="w-100 h-100 d-flex align-items-center justify-content-center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section py-5 py-md-6">
+        <div class="section-bg-shapes">
+            <div class="bg-shape shape-wave-1"></div>
+            <div class="bg-shape shape-wave-2"></div>
+            <div class="bg-shape shape-dot-grid"></div>
+        </div>
+        <div class="container py-4 position-relative" style="z-index: 2;">
+            <h2 class="text-center mb-5">Guest Reviews</h2>
+            
+            <!-- Add Review Button -->
+            <div class="text-center mb-5">
+                <button class="btn btn-dark btn-lg px-5 rounded-pill" data-bs-toggle="modal" data-bs-target="#reviewModal">
+                    ✏️ Write a Review
+                </button>
+            </div>
+
+            <!-- Reviews Display -->
+            <div id="reviewsContainer" class="row g-4">
+                <!-- Template reviews will be removed - Firebase reviews will load here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Modal -->
+    <div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="reviewModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="reviewModalLabel">Write Your Review</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="reviewForm">
+                        <div class="mb-4">
+                            <label for="reviewerName" class="form-label fw-semibold">Your Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control form-control-lg" id="reviewerName" required placeholder="e.g., John D.">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="reviewerEmail" class="form-label fw-semibold">Your Email <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control form-control-lg" id="reviewerEmail" required placeholder="e.g., john@example.com">
+                            <small class="text-muted">Required for verification. Will not be displayed publicly.</small>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold d-block mb-3">Rating <span class="text-danger">*</span></label>
+                            <div class="rating-input d-flex gap-2 justify-content-center">
+                                <input type="radio" class="btn-check" name="rating" id="star5" value="5" required>
+                                <label class="btn btn-outline-warning star-btn" for="star5">
+                                    <span class="star-icon">★</span>
+                                </label>
+                                
+                                <input type="radio" class="btn-check" name="rating" id="star4" value="4">
+                                <label class="btn btn-outline-warning star-btn" for="star4">
+                                    <span class="star-icon">★</span>
+                                </label>
+                                
+                                <input type="radio" class="btn-check" name="rating" id="star3" value="3">
+                                <label class="btn btn-outline-warning star-btn" for="star3">
+                                    <span class="star-icon">★</span>
+                                </label>
+                                
+                                <input type="radio" class="btn-check" name="rating" id="star2" value="2">
+                                <label class="btn btn-outline-warning star-btn" for="star2">
+                                    <span class="star-icon">★</span>
+                                </label>
+                                
+                                <input type="radio" class="btn-check" name="rating" id="star1" value="1">
+                                <label class="btn btn-outline-warning star-btn" for="star1">
+                                    <span class="star-icon">★</span>
+                                </label>
+                            </div>
+                            <small class="text-muted d-block text-center mt-2">Click stars from right to left (5 stars = excellent)</small>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="reviewText" class="form-label fw-semibold">Your Review <span class="text-danger">*</span></label>
+                            <textarea class="form-control form-control-lg" id="reviewText" rows="5" required placeholder="Tell us about your experience..."></textarea>
+                        </div>
+                        
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-dark btn-lg rounded-pill">Submit Review</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Location Section -->
+    <section id="location" class="py-5 py-md-6 location-section">
+        <div class="section-bg-shapes">
+            <div class="bg-shape shape-pentagon-1"></div>
+            <div class="bg-shape shape-cross-1"></div>
+        </div>
+        <div class="container py-4 position-relative" style="z-index: 2;">
+            <h2 class="text-center mb-5">Our Location</h2>
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="ratio ratio-16x9 mb-3 rounded-3 overflow-hidden shadow">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0193825879355!2d-122.42167368468208!3d37.77492927975903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050fa5!2sTwitter%20HQ!5e0!3m2!1sen!2sus!4v1649876543210!5m2!1sen!2sus" 
+                            style="border:0; filter: grayscale(100%);" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <p class="text-center text-muted">
+                        📍 Located in the heart of the city with easy access to attractions and dining
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5 py-md-6">
+        <div class="section-bg-shapes">
+            <div class="bg-shape shape-ring-1"></div>
+            <div class="bg-shape shape-ring-2"></div>
+            <div class="bg-shape shape-sparkle-1"></div>
+        </div>
+        <div class="container py-4 position-relative" style="z-index: 2;">
+            <h2 class="text-center mb-5">Get In Touch</h2>
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-8 col-xl-6">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body p-4 p-md-5">
+                            <div id="successMessage" class="alert alert-success d-none mb-4" role="alert">
+                                Thank you for your message! We'll get back to you soon.
+                            </div>
+                            <form id="contactForm">
+                                <div class="mb-4">
+                                    <label for="name" class="form-label fw-semibold">Name</label>
+                                    <input type="text" class="form-control form-control-lg" id="name" name="name" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="email" class="form-label fw-semibold">Email</label>
+                                    <input type="email" class="form-control form-control-lg" id="email" name="email" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="dates" class="form-label fw-semibold">Check-in & Check-out Dates</label>
+                                    <input type="text" class="form-control form-control-lg" id="dates" name="dates" placeholder="e.g., Dec 15-20, 2024">
+                                </div>
+                                <div class="mb-4">
+                                    <label for="message" class="form-label fw-semibold">Message</label>
+                                    <textarea class="form-control form-control-lg" id="message" name="message" rows="5" required placeholder="Tell us about your stay..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-dark btn-lg w-100 rounded-pill py-3">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0">&copy; 2024 Cozy Haven. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // ===== FIREBASE CONFIGURATION =====
+        const firebaseConfig = {
+            apiKey: "AIzaSyByB9snqP9RxJbwSNDK0qwIu6A3IehXlBg",
+            authDomain: "cozy-airbnb.firebaseapp.com",
+            projectId: "cozy-airbnb",
+            storageBucket: "cozy-airbnb.firebasestorage.app",
+            messagingSenderId: "841470349602",
+            appId: "1:841470349602:web:c6daca67e6f9fb23a5d57b",
+            measurementId: "G-3ZPBHYCCBE"
+        };
+
+        // Initialize Firebase
+        let db;
+        try {
+            firebase.initializeApp(firebaseConfig);
+            db = firebase.firestore();
+            console.log('✅ Firebase initialized successfully!');
+            console.log('🔥 Reviews are now connected to Firebase Cloud Database');
+        } catch (error) {
+            console.error('❌ Firebase initialization error:', error);
+            alert('Firebase connection failed. Please check your internet connection.');
+        }
+
+        // ===== IMAGE GALLERY =====
+        const images = [
+            { icon: '🏡', text: 'Living Room' },
+            { icon: '🛏️', text: 'Master Bedroom' },
+            { icon: '🍽️', text: 'Dining Area' },
+            { icon: '🛁', text: 'Bathroom' },
+            { icon: '🌳', text: 'Outdoor Space' }
+        ];
+
+        function setModalImage(index) {
+            const modalContent = document.getElementById('modalImageContent');
+            modalContent.innerHTML = `
+                <div class="gallery-placeholder-large d-flex flex-column align-items-center justify-content-center w-100 h-100">
+                    <span class="display-1 mb-4" style="font-size: 8rem;">${images[index].icon}</span>
+                    <p class="h2 text-white">${images[index].text}</p>
+                </div>
+            `;
+        }
+
+        // ===== LOAD REVIEWS FROM FIREBASE =====
+        async function loadReviews() {
+            if (!db) {
+                console.log('Firebase not configured yet. Reviews will appear once configured.');
+                return;
+            }
+
+            try {
+                const reviewsSnapshot = await db.collection('reviews')
+                    .orderBy('timestamp', 'desc')
+                    .get();
+                
+                const reviewsContainer = document.getElementById('reviewsContainer');
+                reviewsContainer.innerHTML = ''; // Clear any existing content
+                
+                reviewsSnapshot.forEach((doc) => {
+                    const review = doc.data();
+                    const stars = '★'.repeat(review.rating) + '☆'.repeat(5 - review.rating);
+                    
+                    const reviewCard = document.createElement('div');
+                    reviewCard.className = 'col-12 col-md-6 col-lg-4';
+                    reviewCard.innerHTML = `
+                        <div class="card review-card h-100 border-0 shadow-sm visible">
+                            <div class="card-body p-4">
+                                <div class="stars mb-3">${stars}</div>
+                                <p class="review-text fst-italic mb-3">"${escapeHtml(review.text)}"</p>
+                                <p class="reviewer fw-bold mb-0">- ${escapeHtml(review.name)}</p>
+                                <small class="text-muted d-block mt-2">${review.date}</small>
+                            </div>
+                        </div>
+                    `;
+                    reviewsContainer.appendChild(reviewCard);
+                });
+
+                console.log(`Loaded ${reviewsSnapshot.size} reviews from Firebase`);
+            } catch (error) {
+                console.error('Error loading reviews:', error);
+            }
+        }
+
+        // Helper function to escape HTML and prevent XSS
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Load reviews when page loads
+        document.addEventListener('DOMContentLoaded', loadReviews);
+
+        // ===== SUBMIT REVIEW TO FIREBASE =====
+        document.getElementById('reviewForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            if (!db) {
+                alert('Reviews are not available yet. Please configure Firebase to enable this feature.');
+                return;
+            }
+            
+            const submitButton = this.querySelector('button[type="submit"]');
+            submitButton.disabled = true;
+            submitButton.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Submitting...';
+            
+            const name = document.getElementById('reviewerName').value.trim();
+            const email = document.getElementById('reviewerEmail').value.trim();
+            const rating = parseInt(document.querySelector('input[name="rating"]:checked').value);
+            const text = document.getElementById('reviewText').value.trim();
+            
+            const review = {
+                name: name,
+                email: email,
+                rating: rating,
+                text: text,
+                date: new Date().toLocaleDateString(),
+                timestamp: firebase.firestore.FieldValue.serverTimestamp()
+            };
+            
+            try {
+                // Save to Firebase
+                await db.collection('reviews').add(review);
+                
+                // Add review to page immediately (email won't be displayed)
+                const stars = '★'.repeat(review.rating) + '☆'.repeat(5 - review.rating);
+                
+                const reviewCard = document.createElement('div');
+                reviewCard.className = 'col-12 col-md-6 col-lg-4';
+                reviewCard.innerHTML = `
+                    <div class="card review-card h-100 border-0 shadow-sm visible">
+                        <div class="card-body p-4">
+                            <div class="stars mb-3">${stars}</div>
+                            <p class="review-text fst-italic mb-3">"${escapeHtml(review.text)}"</p>
+                            <p class="reviewer fw-bold mb-0">- ${escapeHtml(review.name)}</p>
+                            <small class="text-muted d-block mt-2">${review.date}</small>
+                        </div>
+                    </div>
+                `;
+                
+                // Add new review at the beginning
+                const reviewsContainer = document.getElementById('reviewsContainer');
+                reviewsContainer.insertBefore(reviewCard, reviewsContainer.firstChild);
+                
+                // Reset form and close modal
+                document.getElementById('reviewForm').reset();
+                const modal = bootstrap.Modal.getInstance(document.getElementById('reviewModal'));
+                modal.hide();
+                
+                // Show success message
+                showSuccessAlert('Thank you! Your review has been submitted successfully.');
+                
+            } catch (error) {
+                console.error('Error saving review:', error);
+                alert('Sorry, there was an error submitting your review. Please try again.');
+            } finally {
+                submitButton.disabled = false;
+                submitButton.innerHTML = 'Submit Review';
+            }
+        });
+
+        // Show success alert
+        function showSuccessAlert(message) {
+            const alertDiv = document.createElement('div');
+            alertDiv.className = 'alert alert-success alert-dismissible fade show position-fixed top-0 start-50 translate-middle-x mt-5';
+            alertDiv.style.zIndex = '9999';
+            alertDiv.innerHTML = `
+                <strong>Success!</strong> ${message}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            `;
+            document.body.appendChild(alertDiv);
+            
+            setTimeout(() => {
+                alertDiv.remove();
+            }, 5000);
+        }
+
+        // ===== CONTACT FORM =====
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                dates: document.getElementById('dates').value,
+                message: document.getElementById('message').value
+            };
+            
+            console.log('Form submitted:', formData);
+            
+            const successMsg = document.getElementById('successMessage');
+            successMsg.classList.remove('d-none');
+            document.getElementById('contactForm').reset();
+            
+            setTimeout(function() {
+                successMsg.classList.add('d-none');
+            }, 5000);
+        });
+
+        // ===== SMOOTH SCROLLING =====
+        document.querySelectorAll('a.nav-link').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href.startsWith('#')) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                        const targetPosition = target.offsetTop - navbarHeight;
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                        
+                        const navbarCollapse = document.getElementById('navbarNav');
+                        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                        if (bsCollapse) {
+                            bsCollapse.hide();
+                        }
+                    }
+                }
+            });
+        });
+
+        // ===== SCROLL ANIMATIONS =====
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with animate-on-scroll class
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
